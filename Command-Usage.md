@@ -1,6 +1,4 @@
-## Command Usage
-
-### Usage of mcpw_manager
+## Usage of mcpw_manager
 
 	usage: mcpw_manager [-h] -p PYTHON_FILE [-d RESULT_DIR] mode ...
 
@@ -28,7 +26,7 @@
 	    analyse             analyse function will be called
 		custom              runs the mcstas compiler, c compiler and a everyting that is in the function called custom in your python file. analyse function will be called !!!EXTREMLY EXPERIMENTAL!!!
 
-### Usage of mcpw_setup
+## Usage of mcpw_setup
 
 	usage: mcpw_setup [-h] -I INSTRUMENT [-d WORKING_DIR] [-m MCSTAS] [-o OUTPUT_DIR] [-c COMPONENT_DIR] mode ...
 
