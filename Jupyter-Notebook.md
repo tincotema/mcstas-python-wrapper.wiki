@@ -12,13 +12,13 @@ Next you have to initialize the local variables:
 The default for mcstas is 'mcstas'
 You will get a printout for your mcvariable class. copy the section into the next cell and execute it.
 
-Now var and mcvar should be initialized and you can run a simmulation with:
+Now var and mcvar should be initialized and you can run a simulation with:
 
 	mcvar, res = simulate(var, mcvar, sim='bla'[,var_list=[], var_list_csv=PATH, recompile=False, verbose=False])
 
-This function returns the used mcvariables and a list of result directorys where the simulation results are saved.
+This function returns the used mcvariables and a list of result directory where the simulation results are saved.
 If the command is called a second time with the same value for dn, the mcvariables and result directorys for this dn will be loaded end returned.
-The var_list parameter expects an array in the form discribed above.
+The var_list parameter expects an array in the form described above.
 
 If you want to use the default mcstas plotter, you can import it:
 
@@ -26,7 +26,7 @@ If you want to use the default mcstas plotter, you can import it:
 	mcplot(var,mcvar)
 
 ###Functions explicit for jupyter notebook:
-Function returning mcvariables from simmulation:
+Function returning mcvariables from simulation:
 
 	load_mcvariables(var, sim='')
 
