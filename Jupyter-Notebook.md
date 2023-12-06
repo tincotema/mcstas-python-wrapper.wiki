@@ -26,4 +26,9 @@ If you want to use the default mcstas plotter, you can import it:
 	from mcpw.mcstas_wrapper import mcplot
 	mcplot(var,mcvar)
 
+###Functions explicit for jupyter notebook:
+Function returning mcvariables from simmulation:
+
+	load_mcvariables(var, sim='')
+
 
