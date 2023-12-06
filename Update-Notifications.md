@@ -13,11 +13,11 @@ added function mcvar_list
 
 ### 0.6.0:
 
-"var_list" file renamed to "var_list.csv". This needs to be updated manually in older simulation_results foulders
+"var_list" file renamed to "var_list.csv". This needs to be updated manually in older simulation_results folders
 in the var_list columns can no be ignored by adding a '#' infront of the variable name.
 
 Jupyter no longer needs a "local_var.py" file.
-Known Issue: if a compile flage is changed, this dose not trigger a recompile as in the command line version.
+Known Issue: if a compile flag is changed, this dose not trigger a recompile as in the command line version.
 This can be mitigated using the recompile flag in the simulate function
 
 ### 0.5.8:
@@ -31,7 +31,7 @@ added mcpw.mcstas_wrapper.return_detector
 
 ### 0.5.0:
 mcvariables and variables are no longer classes but dicts.
-This was done due to compatibility problems between simmuations done from command line (mcpw_manager)
+This was done due to compatibility problems between simulations done from command line (mcpw_manager)
 and jupyter notebook
 
 Also mcvar.dn is now mcvar['sim']
