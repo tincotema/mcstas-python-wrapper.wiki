@@ -64,8 +64,3 @@ By handing over a matplotlib.axes.Axes opject, the detector image will be plotte
 For 1D axes.errorbar() and 2D axes.imshow() will be used.
 xlabel, ylable, title and in case of 2D, the xy scale, will be set accordingly to the additional information provided in the detector file.
 
-###Functions explicit for jupyter notebook:
-Function returning mcvariables from simmulation:
-
-	load_mcvariables(var, sim='')
-
