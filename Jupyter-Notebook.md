@@ -1,4 +1,3 @@
-## Jupyter Notebook
 
 This Package can be used also in jupyter notebook.
 
