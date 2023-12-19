@@ -15,3 +15,22 @@
 
 [Change log](https://github.com/tincotema/mcstas-python-wrapper/wiki/Change-log)
 
+## Quick start
+### Requirements
+- mcstas
+- gcc
+- numpy
+- matplotlib
+
+### Instalatlion
+- Install with `pip install mcpw`
+
+### First setup
+
+- Enter the directory with your mcstas instrument
+- run `mcpw_setup -I 'your_instrument.instr' -m 'path_to_mcstas_executable'`
+
+### Final step
+- run `mcpw_manager -p 'your_instrument.py' full`
+
+For more detailed instructions see the Install section.
