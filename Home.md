@@ -9,8 +9,7 @@
 
 [Jupyter Notebook](https://github.com/tincotema/mcstas-python-wrapper/wiki/Jupyter-Notebook)
 
-[Command Usage](https://github.com/tincotema/mcstas-python-wrapper/wiki/Command-Usage)https://github.com/tincotema/mcstas-python-wrapper
-/wiki/Command-Usage
+[Command Usage](https://github.com/tincotema/mcstas-python-wrapper/wiki/Command-Usage)https://github.com/tincotema/mcstas-python-wrapper/wiki/Command-Usage
 
 [Function overview](https://github.com/tincotema/mcstas-python-wrapper/wiki/Function-overview)
 
