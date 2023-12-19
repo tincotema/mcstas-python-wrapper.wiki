@@ -5,7 +5,7 @@
 
 [Installation](https://github.com/tincotema/mcstas-python-wrapper/wiki/Installation)
 
-[Key Functionalitys](https://github.com/tincotema/mcstas-python-wrapper/wiki/Overview-of-Functionality)
+[Key Functionalites](https://github.com/tincotema/mcstas-python-wrapper/wiki/Overview-of-Functionality)
 
 [Jupyter Notebook](https://github.com/tincotema/mcstas-python-wrapper/wiki/Jupyter-Notebook)
 
