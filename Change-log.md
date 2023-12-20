@@ -1,3 +1,11 @@
+### 1.0.0:
+
+- moved non strictly necessery c-compiler flags to local_var
+- fixed bug with applying local_var compiler flags
+- updated setup templates
+- code cleanup
+
+
 
 ### 0.6.2:
 
